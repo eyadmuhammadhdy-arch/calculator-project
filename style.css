@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.pargraph, .my_data {
+    margin: 20px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+#calculator_container {
+    width: 250px;
+    margin: 20px auto;
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#display_area {
+    height: 40px;
+    background: #fff;
+    margin-bottom: 10px;
+    text-align: right;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.calculator_row {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+
+button {
+    width: 50px;
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ddd;
+}
